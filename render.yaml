@@ -1,12 +1,11 @@
+# Free tier: a web service with a tiny health endpoint. The bot pings its own
+# URL every 10 minutes so Render never puts it to sleep.
 services:
-  - type: worker
+  - type: web
     name: rug-radar
     runtime: docker
-    plan: starter
-    disk:
-      name: rugradar-data
-      mountPath: /data
-      sizeGB: 1
+    plan: free
+    healthCheckPath: /
     envVars:
       - key: TELEGRAM_BOT_TOKEN
         sync: false
@@ -16,7 +15,11 @@ services:
         value: demo
       - key: GEMINI_API_KEY
         sync: false
+      - key: GEMINI_MODEL
+        value: gemini-2.5-flash
       - key: SOLANA_RPC_URL
         value: https://api.mainnet-beta.solana.com
       - key: BRIEF_CHAT_ID
         sync: false
+      - key: DB_PATH
+        value: /tmp/rugradar.sqlite3

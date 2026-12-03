@@ -9,6 +9,7 @@ from html import escape
 
 from telegram import LinkPreviewOptions, Update
 from telegram.constants import ParseMode
+from . import keepalive
 from telegram.ext import (Application, CommandHandler, ContextTypes, Defaults, MessageHandler,
                           filters)
 
@@ -273,6 +274,8 @@ async def _post_init(app: Application) -> None:
     jq = app.job_queue
     jq.run_repeating(job_scan, interval=s.scan_interval_min * 60, first=20, name="scan")
     jq.run_repeating(job_watches, interval=s.watch_interval_min * 60, first=60, name="watches")
+    if keepalive.self_ping_url():
+        jq.run_repeating(keepalive.job_self_ping, interval=600, first=120, name="keepalive")
     jq.run_daily(job_brief, time=dt.time(hour=s.brief_hour_utc, tzinfo=dt.timezone.utc), name="brief")
     await app.bot.set_my_commands([
         ("check", "Rug-risk score for a token"), ("scanwallet", "Rate every token in a wallet"),
@@ -315,6 +318,7 @@ def main() -> None:
     settings = load_settings()
     if not settings.telegram_bot_token:
         raise SystemExit("TELEGRAM_BOT_TOKEN is not set. Copy .env.example to .env and fill it in.")
+    keepalive.start_health_server()
     build_app(settings).run_polling(allowed_updates=Update.ALL_TYPES)
 
 
