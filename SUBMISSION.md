@@ -7,8 +7,8 @@
 **One-liner:** A Telegram agent that screens Solana tokens for rug risk. It explains each score from Coingecko onchain data and live Solana state, and it never invents a number.
 
 **Links**
-- Repo (public): [https://github.com/<you>/rug-radar]
-- Live bot: [https://t.me/<your_bot_username>]
+- Repo (public): https://github.com/dayowin123/Rug-radar
+- Live bot: https://t.me/rug_90radarbot
 - Daily brief channel: [https://t.me/<your_channel>]
 - Demo video (≤ 3 min): [YouTube / Loom / X link]
 
