@@ -1,0 +1,22 @@
+services:
+  - type: worker
+    name: rug-radar
+    runtime: docker
+    plan: starter
+    disk:
+      name: rugradar-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: COINGECKO_API_KEY
+        sync: false
+      - key: COINGECKO_PLAN
+        value: demo
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SOLANA_RPC_URL
+        value: https://api.mainnet-beta.solana.com
+      - key: BRIEF_CHAT_ID
+        sync: false
