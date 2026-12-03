@@ -13,12 +13,7 @@ Paste a token address and Rug Radar returns a **0–100 risk score** (🟢 Safe 
 |---|---|---|---|
 | ![check](docs/screenshots/check.png) | ![scanwallet](docs/screenshots/scanwallet.jpg) | ![brief](docs/screenshots/brief.jpg) | ![watch](docs/screenshots/watch.jpg) |
 
-<!-- Add 2–4 screenshots/GIFs here before submitting, e.g.:
-![/check result](docs/screenshots/check.png)
-![wallet scan](docs/screenshots/scanwallet.png)
-![daily brief](docs/screenshots/brief.png)
-![watch alert](docs/screenshots/alert.png)
--->
+> **Built from scratch during the hackathon (from 1 Dec 2026).** It is a new project, not an existing one.
 
 ---
 
