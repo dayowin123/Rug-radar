@@ -1,0 +1,39 @@
+RUG RADAR DEMO VIDEO: VOICEOVER SCRIPT
+Voice: edge-tts en-US-AndrewNeural (+4% rate). Final video 2:16 (135.8s).
+
+[0:00.00 - 0:11.30] Intro title card
+  Thousands of tokens launch on Solana every day, and most of them are built to rug.
+  Rug Radar is a Telegram agent that tells you how risky a token is, in seconds.
+
+[0:11.30 - 0:45.63] Clip 1: /check risky new token (Bonsai)
+  Paste an address, and you get a risk score from 0 to 100, with every reason shown.
+  This new token, Bonsai, scores 46: Caution.
+  +20 because the market is only minutes old, +18 for thin liquidity of about $2.5K, and +5 for a low GeckoTerminal trust score.
+  Market data comes from the Coingecko onchain API, and mint and freeze authorities are read live from Solana RPC.
+  Gemini only writes the words. Code checks every number against the data.
+
+[0:45.63 - 1:02.47] Clip 2: /check BONK
+  Now the same check on BONK: 5 out of 100, Safe.
+  $1.32M of liquidity, a market 217 days old, over a million holders, and authorities revoked.
+  The score moves with the data, not with the hype.
+
+[1:02.47 - 1:23.43] Clip 3: /scanwallet
+  You can also scan a whole wallet.
+  Rug Radar reads every SPL token account over Solana RPC, prices them with Coingecko, and scores the 8 largest positions.
+  Here it flags 3 Danger tokens. TSLAx scores 77: its mint authority is still live, so more supply can be printed at any time.
+
+[1:23.43 - 1:37.87] How it works card
+  Rug Radar also works when nobody is asking.
+  Every 10 minutes it pulls new Solana pools from the Coingecko onchain API, filters out thin liquidity, honeypots and wash trading, and deep-scores the survivors.
+
+[1:37.87 - 1:50.13] Clip 4: /brief
+  Once a day, it posts a brief to a Telegram channel.
+  60 new pools scanned in 24 hours, 5 passed the filters, and the cleanest tokens are listed with liquidity re-checked live.
+
+[1:50.13 - 2:02.40] Clip 5: /watch
+  Holding something risky anyway? Watch it.
+  Rug Radar saves a baseline and checks every 5 minutes. If liquidity drops 30% or price falls 40%, you get an alert.
+
+[2:02.40 - 2:15.83] End card
+  Coingecko onchain data, live Solana state, and Gemini for words, never for numbers. Open source, with 53 tests.
+  Rug Radar: check before you ape.

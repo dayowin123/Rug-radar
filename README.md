@@ -6,6 +6,13 @@ Paste a token address and Rug Radar returns a **0–100 risk score** (🟢 Safe 
 
 > Built for the Coingecko × Superteam **Long Tail: AI Agents** track (build window 1–15 Dec 2026). The whole project was built inside that window.
 
+**▶ Demo video (2:16):** https://youtu.be/8u2FoUH-lPU
+**🤖 Try the bot:** https://t.me/rug_90radarbot · **📰 Daily brief channel:** https://t.me/rugRadardaily12 · Live on Render (free tier, first reply after idle can take ~50 s).
+
+| `/check` | `/scanwallet` | `/brief` | `/watch` |
+|---|---|---|---|
+| ![check](docs/screenshots/check.png) | ![scanwallet](docs/screenshots/scanwallet.jpg) | ![brief](docs/screenshots/brief.jpg) | ![watch](docs/screenshots/watch.jpg) |
+
 <!-- Add 2–4 screenshots/GIFs here before submitting, e.g.:
 ![/check result](docs/screenshots/check.png)
 ![wallet scan](docs/screenshots/scanwallet.png)

@@ -9,8 +9,8 @@
 **Links**
 - Repo (public): https://github.com/dayowin123/Rug-radar
 - Live bot: https://t.me/rug_90radarbot
-- Daily brief channel: [https://t.me/<your_channel>]
-- Demo video (≤ 3 min): [YouTube / Loom / X link]
+- Daily brief channel: https://t.me/rugRadardaily12
+- Demo video (≤ 3 min): https://youtu.be/8u2FoUH-lPU
 
 **Problem**
 Most new Solana tokens are launched to be dumped. Retail traders find them in Telegram groups and have seconds to decide. The risk data exists: liquidity, holder concentration, mint/freeze authority, Token-2022 tricks, sell pressure. But it is spread across five tabs, and most "AI" bots answer with made-up confidence.
@@ -38,6 +38,6 @@ Live mint and freeze authority come from `getAccountInfo` on the mint. A Token-2
 
 **Team:** [Your name / handle] · X: [@handle] · Telegram: [@handle]
 
-**Screenshots (2–4):** [check.png] [scanwallet.png] [brief.png] [alert.png]. Put them in `docs/screenshots/` and link them in the README.
+**Screenshots:** docs/screenshots/ (check, scanwallet, brief, watch, status), shown at the top of the README.
 
 **Build in public:** [link to your X posts tagging @coingecko_api and @superteam]
